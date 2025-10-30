@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            height: 100%;
+            font-family: sans-serif;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            gap: 16px;
+            padding: 16px;
+        }
+
+        .header, .footer {
+            border-radius: 8px;
+            padding: 16px;
+            color:white;
+        }
+
+        .header {
+        background: #1e90ff;
+        box-shadow: 0 4px 0 #0077ea;
+        }
+
+        .footer {
+            background: #4169e1;
+            box-shadow: 0 4px 0 #1d44b8;
+        }
+
+        .content {
+            flex: 1;
+            display: flex;
+            gap: 16px;
+        }
+
+        .main {
+            flex: 1;
+            background: #3cb371;
+            box-shadow: 0 4px 0 #2f8d59;
+            border-radius: 8px;
+            padding: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            align-content: flex-start;
+            min-height: 0;
+        }
+
+        .section-title {
+            width: 100%;
+            color: white;
+        }
+
+
+        .sidebar {
+            background: #ff6347;
+            box-shadow: 0 4px 0 #e02200;
+            border-radius: 8px;
+            width: 200px;
+            color: white;
+        }
+
+        .item {
+            background: #2f8d59;
+            box-shadow: 0 4px 0 #226741;
+            border-radius: 8px;
+            color: white;
+            padding: 16px;
+            flex: 1 1 100px;
+            text-align: center;
+        }
+
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <header class="header">header</header>
+        <div class="content">
+            <main class="main">
+                <div class="section-title">main</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+            </main>
+
+            <aside class="sidebar">sidebar</aside>
+        </div>
+
+        <footer class="footer">footer</footer>
+    </div>
+</body>
+</html>
